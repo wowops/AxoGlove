@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "name": "mglove_fixed_side_v1",
+  "description": "Current Mglove side-view topology; coordinates are normalized by F-to-K.",
+  "pivot_radius_fraction": [0.003, 0.04],
+  "red_radius_fraction": [0.003, 0.04],
+  "fk_image_fraction": [0.025, 0.65],
+  "allow_reflection": true,
+  "linkss_base_rotation_deg": [-45, -30, -15, 0, 15, 30, 45],
+  "hand_distal_axis": [-1.0, 0.0],
+  "topology": [
+    ["D", "A"], ["A", "B"], ["B", "G"], ["G", "C"], ["C", "D"], ["C", "F"],
+    ["F", "L"], ["L", "J"], ["J", "I"], ["I", "K"], ["K", "F"],
+    ["H", "MCP"], ["MCP", "PIP"], ["PIP", "DIP"]
+  ],
+  "template_points": {
+    "A": [-1.721400, 1.117683],
+    "B": [-1.787577, 0.563218],
+    "C": [-1.600000, 0.000000],
+    "D": [-1.480000, 0.600000],
+    "G": [-1.910224, 0.078494],
+    "F": [0.000000, 0.000000],
+    "L": [-0.717200, -0.000102],
+    "J": [-0.717297, 0.679898],
+    "I": [-0.579653, 1.521922],
+    "K": [0.000000, 1.000000]
+  }
+}

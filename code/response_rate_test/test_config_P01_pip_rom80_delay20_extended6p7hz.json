@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "test_name": "Mglove servo-shaft highest 20 ms phase-derived response frequency",
+  "participant": "P01",
+  "condition": "assembled-bench-unworn",
+  "supply_voltage_v": 7.4,
+  "supply_voltage_basis": "operator_selected; STS3032 suffix and voltage rating not verified",
+  "hardware_model_reported": "STS3032",
+  "operator_range_witness_required": true,
+  "range_revalidation_reason": "PIP绳张力自来源ROM以来已改变；80%目标区间须在当前装配下断扭矩重新见证",
+  "required_rom_percent": 80,
+  "formal_peak_to_peak_rom_fraction": 0.8,
+  "preflight_peak_to_peak_rom_fraction": 0.8,
+  "preflight_frequency_hz": 0.5,
+  "formal_start_frequency_hz": 2.0,
+  "coarse_factor": 1.25,
+  "frequency_resolution_hz": 0.05,
+  "maximum_frequency_hz": 6.7,
+  "transient_cycles": 2,
+  "analysis_cycles": 5,
+  "repeats": 3,
+  "tracking_criterion": "delay20",
+  "decision_policy": {
+    "sweep_response_retries": 0,
+    "candidate_statistic": "median_of_three_cutoffs",
+    "confirmation_trials": 3,
+    "confirmation_passes_required": 2,
+    "invalid_retries": 1
+  },
+  "pass_criteria": {
+    "amplitude_ratio_min": 0.9,
+    "amplitude_ratio_max": 1.1,
+    "max_abs_phase_derived_delay_ms": 20.0,
+    "max_phase_aligned_nrmse_of_peak_to_peak": 0.1,
+    "max_dropout_pct": 1.0,
+    "max_hold_drift_counts": 25
+  },
+  "firmware": {
+    "expected_banner": "Mglove response_rate_test v4.1",
+    "debug_baud": 115200,
+    "servo_baud": 1000000,
+    "speed_unit": "encoder_counts_per_second",
+    "test_speed_raw": 4095,
+    "center_speed_raw": 300,
+    "test_acc_raw": 0,
+    "center_acc_raw": 5,
+    "test_torque_limit": 1000,
+    "hold_torque_limit": 300,
+    "heartbeat_timeout_ms": 500
+  },
+  "dofs": {
+    "pip": {
+      "dof": "pip",
+      "servo_id": 1,
+      "participant": "P01",
+      "low_raw": 2357,
+      "high_raw": 2588,
+      "center_raw": 2472,
+      "span_raw": 231,
+      "formal_amplitude_raw": 92,
+      "preflight_amplitude_raw": 92,
+      "joint_min_median_raw": 2588,
+      "joint_max_median_raw": 2357,
+      "valid_trials": 5,
+      "source_result_dir": "E:\\university\\projects\\UROP2100\\Mglove\\code\\human_rom_test\\results\\P01_pip_20260913_223921",
+      "source_data_dir": "E:\\university\\projects\\UROP2100\\Mglove\\code\\human_rom_test\\data\\P01\\worn-isolated_pip_20260913_223921"
+    }
+  },
+  "selected_dofs": ["pip"],
+  "prepared_at": "2026-09-15T01:13:13+08:00"
+}

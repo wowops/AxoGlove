@@ -18,6 +18,351 @@
       "destination": "code/finger_main/host/joint_calibration.py",
       "bytes": 4166,
       "sha256": "52535d4a5c78cfbb701c513a84e292078a00d4a9cade98cdbca70d1d44585abf"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/.gitignore",
+      "destination": "code/human_rom_test/.gitignore",
+      "bytes": 40,
+      "sha256": "e617294494889b64f4a215a1e2ac7430be4e80dd5ff97556b124b74c70867213"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/hsv_config.json",
+      "destination": "code/human_rom_test/hsv_config.json",
+      "bytes": 94,
+      "sha256": "524b206a9d9299e3c439fc78836bc0600f613b8f2717ebe3d9f0d362b4c7deb2"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/human_rom_test.ino",
+      "destination": "code/human_rom_test/human_rom_test.ino",
+      "bytes": 16067,
+      "sha256": "98cc1a0f03939319fac737cde9e75fa4a10ab30b9463438e03c148eaada152c2"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/legacy_originals/P01/worn-isolated_side_20260824_212944/metadata.json",
+      "destination": "code/human_rom_test/legacy_originals/P01/worn-isolated_side_20260824_212944/metadata.json",
+      "bytes": 1703,
+      "sha256": "450a49eed9f693e3d65133e6c5ec62bfefc6ae65f40ab5124913cb9f4f972d96"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/migrate_legacy_side_to_five_cycles.py",
+      "destination": "code/human_rom_test/migrate_legacy_side_to_five_cycles.py",
+      "bytes": 9936,
+      "sha256": "a4ee8d6c7147c5a9f8fb42fcc5659b28e356d9ff0f70fb1d445e4cf64aef0f2d"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/participants_template.csv",
+      "destination": "code/human_rom_test/participants_template.csv",
+      "bytes": 266,
+      "sha256": "7c281066877ee442d0c169ba9fa48fa1860433d2b346d3f06744e68f41a422cb"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/README.md",
+      "destination": "code/human_rom_test/README.md",
+      "bytes": 33437,
+      "sha256": "7e934555bb8a660302337202a81cffb3754565ab7c02042f22a6022808a6b6a6",
+      "source_sha256": "974f17093e5efeb718f6a354aac90a5b03f79fdb3e15fe6dd51b20330dc6bcd7",
+      "migration_note": "Documentation paths adjusted to AxoGlove"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/requirements.txt",
+      "destination": "code/human_rom_test/requirements.txt",
+      "bytes": 80,
+      "sha256": "d97788d484f2fd282374c8304fd20164cfd85b762334148d43b0bad3b98c3844"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/rom_analyze.py",
+      "destination": "code/human_rom_test/rom_analyze.py",
+      "bytes": 77203,
+      "sha256": "dca69b2d48c2be973b11f2d50c3007db95bb3b206c00f18682a5166c6b12d1b1"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/rom_capture.py",
+      "destination": "code/human_rom_test/rom_capture.py",
+      "bytes": 109642,
+      "sha256": "a89b3d7657f4353dd53afff1dfc71f4987b306d1b5aeb227d3eacae686661bba"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/sessions_template.csv",
+      "destination": "code/human_rom_test/sessions_template.csv",
+      "bytes": 360,
+      "sha256": "4c0fec834abee7730aa1885484a043105de8ab8ac3fcb8329ce05994110d538a"
+    },
+    {
+      "source": "UROP2100/Mglove/code/human_rom_test/test_rom_offline.py",
+      "destination": "code/human_rom_test/test_rom_offline.py",
+      "bytes": 49002,
+      "sha256": "680dc4a920a5fdb353ea03783cef22fdf0dac7ab1942b4871b604ae14e65b73c"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/.gitignore",
+      "destination": "code/response_rate_test/.gitignore",
+      "bytes": 156,
+      "sha256": "18c459d64a6112aa5a6e9ddc13bad67a004caa0d0df228f4cd238f9029967b41",
+      "source_sha256": "bfc508f7b65bdfe9d5bc27d9a40178ed6a00bbe58612652620aa07392c3a9d9b",
+      "migration_note": "Allow imported configuration snapshots to be tracked"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/README.md",
+      "destination": "code/response_rate_test/README.md",
+      "bytes": 36526,
+      "sha256": "d339915113868a9183584bd23ff59e4d4bfa8ae505a621224085d33b0ad6587a",
+      "source_sha256": "3c3a9c42ea433505ba6217c062aa478433ad75c6eea5b45e4d47ec4bf29401e1",
+      "migration_note": "Documentation paths adjusted to AxoGlove"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/requirements.txt",
+      "destination": "code/response_rate_test/requirements.txt",
+      "bytes": 43,
+      "sha256": "60d1dc5aca73b5a3c8e8bdc2d6b6a881c1a8d644f1d70f1b561f2903174e4638"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/response_4hz_side.py",
+      "destination": "code/response_rate_test/response_4hz_side.py",
+      "bytes": 17616,
+      "sha256": "5fd6be2b73621c0f1484f258d466f6439a8bd2053180dc7fc07d338602e5d0be"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/response_analyze.py",
+      "destination": "code/response_rate_test/response_analyze.py",
+      "bytes": 36732,
+      "sha256": "d50af68a30eaba4c17e74b10c144281f7df54a1df4db3c0f3d7c53f1b5888c9f"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/response_capture.py",
+      "destination": "code/response_rate_test/response_capture.py",
+      "bytes": 74480,
+      "sha256": "c18a86bda4bc76b7b4631744eb0cc5c5c7a03597f2d5dc2974cfb739731d1246"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/response_rate_test.ino",
+      "destination": "code/response_rate_test/response_rate_test.ino",
+      "bytes": 22265,
+      "sha256": "aab359d8dcab2318a01a92cb29612ecbf419ddf67ac80e6a40a6335ffecd7ace"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_mcp.json",
+      "destination": "code/response_rate_test/test_config_P01_mcp.json",
+      "bytes": 2096,
+      "sha256": "94c44e1bd62a0867057af89b4f66994b625ae3191f2b6f3e78f80354f898e389"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_mcp_anchor2259_span302_delay20.json",
+      "destination": "code/response_rate_test/test_config_P01_mcp_anchor2259_span302_delay20.json",
+      "bytes": 2846,
+      "sha256": "241648b63b420cc9d02be46b965326c595333be9b8bf4903d5600d212eff387e"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_mcp_anchor2259_span302_rom50_delay20_extended8hz.json",
+      "destination": "code/response_rate_test/test_config_P01_mcp_anchor2259_span302_rom50_delay20_extended8hz.json",
+      "bytes": 2878,
+      "sha256": "3323ab130e43cf5366db74e9a294f6f6f6e078c4daf5703822376eb401aad056"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_mcp_anchor2259_span302_rom80_delay20.json",
+      "destination": "code/response_rate_test/test_config_P01_mcp_anchor2259_span302_rom80_delay20.json",
+      "bytes": 2878,
+      "sha256": "ee368ce2368d263532c1258742fd33b885e730d75564438df97724d543e512be"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_mcp_anchor2265_span302.json",
+      "destination": "code/response_rate_test/test_config_P01_mcp_anchor2265_span302.json",
+      "bytes": 2621,
+      "sha256": "0cd607726dddf1b86c5a9d1c8bfd62392bf635d2461a237f46ba894ed095c1a5"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_pip_rom50_80_delay20_max7hz.json",
+      "destination": "code/response_rate_test/test_config_P01_pip_rom50_80_delay20_max7hz.json",
+      "bytes": 2379,
+      "sha256": "9dadf2bda87cdedafaa20d4a91a3874decdba3245da13cff0138b5a85e98d6bb"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_pip_rom50_delay20.json",
+      "destination": "code/response_rate_test/test_config_P01_pip_rom50_delay20.json",
+      "bytes": 2120,
+      "sha256": "341133ccd14208c2a78153007a954ef6e2e4828afe7e87867de82bcc41445a2c"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_pip_rom50_delay20_extended8hz.json",
+      "destination": "code/response_rate_test/test_config_P01_pip_rom50_delay20_extended8hz.json",
+      "bytes": 2329,
+      "sha256": "caaa7b153d779f595cf70b4327df51cb00c09cac20b0afca925ded1f2a31aeba"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_pip_rom80_delay20_extended6p7hz.json",
+      "destination": "code/response_rate_test/test_config_P01_pip_rom80_delay20_extended6p7hz.json",
+      "bytes": 2434,
+      "sha256": "44ece8c155f4857998f667c7a990dfdbb24c459737d7e18044f2fa0f007022f9"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_side.json",
+      "destination": "code/response_rate_test/test_config_P01_side.json",
+      "bytes": 2103,
+      "sha256": "41fe8fd90bb7b6189efc08c7499b8e8083f267dc44230bd3a0acbe350fed6100"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_side_anchor2197_span459.json",
+      "destination": "code/response_rate_test/test_config_P01_side_anchor2197_span459.json",
+      "bytes": 2709,
+      "sha256": "fc5e279b7f98bc48bd7dcc26ee1b4177ae4051e8cf758f73af3501613759bb73"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_side_anchor2259_span459_delay20.json",
+      "destination": "code/response_rate_test/test_config_P01_side_anchor2259_span459_delay20.json",
+      "bytes": 2965,
+      "sha256": "76ca6d649e3e250b9c97137d169c623379363425225cd935afee2b018f1ccd82"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_config_P01_side_anchor2259_span459_rom80_delay20.json",
+      "destination": "code/response_rate_test/test_config_P01_side_anchor2259_span459_rom80_delay20.json",
+      "bytes": 2996,
+      "sha256": "ce8569ae161da8a47f689e40ebaff29cacf48aba3bc451492e779d62e7201dff"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_response_4hz_offline.py",
+      "destination": "code/response_rate_test/test_response_4hz_offline.py",
+      "bytes": 6488,
+      "sha256": "f5bccad1bb99168876a987e37ed96128f0b485fb8d550a9dbfadb364da656717"
+    },
+    {
+      "source": "UROP2100/Mglove/code/response_rate_test/test_response_offline.py",
+      "destination": "code/response_rate_test/test_response_offline.py",
+      "bytes": 88424,
+      "sha256": "72798efb7298d0a97851fbaacfea1675462d32e133c99e6a30c54d5effb5ab6c"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/.gitignore",
+      "destination": "code/three_dof_decoupling/.gitignore",
+      "bytes": 49,
+      "sha256": "b5e05e8c5c8a9d3ac2c481459682764b195380aba234aef5c71d71c22f0e395e"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/analyze.py",
+      "destination": "code/three_dof_decoupling/analyze.py",
+      "bytes": 19233,
+      "sha256": "fe36a2cc7409ddbf3ca200fb07b201b96d82826e692d910bbee39fb0236f7d34"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/bench_config.example.json",
+      "destination": "code/three_dof_decoupling/bench_config.example.json",
+      "bytes": 801,
+      "sha256": "6bfb572595f9efe44a9e43c6cbacfda5c3d40a5b07e6a79e5dcfbc7c0431f34f"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/capture.py",
+      "destination": "code/three_dof_decoupling/capture.py",
+      "bytes": 76072,
+      "sha256": "be2d742fc8c77b72c0d7d07370e5752ebd037afa25678534c637373985864d95"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/common.py",
+      "destination": "code/three_dof_decoupling/common.py",
+      "bytes": 12454,
+      "sha256": "fdca4479659ce68c4eb850e8717ad3b56b234f37e92cd88e456fa52fc5a452ea"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/README.md",
+      "destination": "code/three_dof_decoupling/README.md",
+      "bytes": 13592,
+      "sha256": "426dc0acf59278b9ce8015aca9d6c9baa69c6e0c6761df4b70502633ad15b71e"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/requirements.txt",
+      "destination": "code/three_dof_decoupling/requirements.txt",
+      "bytes": 61,
+      "sha256": "686964d903f19b5e4d8e9b1c0334b899a8677df2fecf17487c92328fb2226e5e"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/test_offline.py",
+      "destination": "code/three_dof_decoupling/test_offline.py",
+      "bytes": 38641,
+      "sha256": "be8ee98aec87ac11eaa5cf7fe49a16c7cbf18305f59748623530f13ddb901fd1"
+    },
+    {
+      "source": "UROP2100/Mglove/code/three_dof_decoupling/three_dof_decoupling.ino",
+      "destination": "code/three_dof_decoupling/three_dof_decoupling.ino",
+      "bytes": 26829,
+      "sha256": "b06f55a5bb3fa4eeb05861d91fe49388cd5e7d0419b61279e7f93d55b11b25a4"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/.gitignore",
+      "destination": "code/calibration/.gitignore",
+      "bytes": 29,
+      "sha256": "4862d3247cb1cfc0c4fb6a3bfc25fe4724fb70513b1b27eb9e4f49f89d9d8086"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/__init__.py",
+      "destination": "code/calibration/__init__.py",
+      "bytes": 146,
+      "sha256": "f028eebc58af9045f8eaedfea9a10be006f06b50614ac97145ebacd5f07e5358"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/annotator.py",
+      "destination": "code/calibration/annotator.py",
+      "bytes": 9969,
+      "sha256": "285f9760703ca31b2c2c9c433f1275e2a78dce5fc88a54dde50fe99bbef260ce"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/auto_detector.py",
+      "destination": "code/calibration/auto_detector.py",
+      "bytes": 39680,
+      "sha256": "1b9ee9745f4be1a18bfee061a76434d4cf1545de2af0a377992d1236763584da"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/calibrate.py",
+      "destination": "code/calibration/calibrate.py",
+      "bytes": 8114,
+      "sha256": "13be287c684354a3d79b7cb5dbb5a52c73b0ddf0b2e3addc23056e5f85915426"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/capture.py",
+      "destination": "code/calibration/capture.py",
+      "bytes": 11758,
+      "sha256": "54de22135f2613da860b26ecd74647cfa938b1c0d01b66ba2d23eb20fe1c5fc4"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/core.py",
+      "destination": "code/calibration/core.py",
+      "bytes": 19216,
+      "sha256": "4e6fe19e85d5234b5d4ba984c877e84495b6cfb87f02faf2ff8cbee29470beca"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/profiles/fixed_side_v1.json",
+      "destination": "code/calibration/profiles/fixed_side_v1.json",
+      "bytes": 954,
+      "sha256": "d56c90f83679e786ce4660dc2d4c9fd34e4c79b58c35e9915deb2bfcf37e1e57"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/README.md",
+      "destination": "code/calibration/README.md",
+      "bytes": 4888,
+      "sha256": "17f671390df0ad55f2f8a7487dd550a33ef65985d5484e3b5011aa076d1d768b",
+      "source_sha256": "5c1f0a3c4809eb9530957abfb9ff46c75a37c509353601f184efdc1120e8c435",
+      "migration_note": "Documentation paths adjusted to AxoGlove"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/requirements.txt",
+      "destination": "code/calibration/requirements.txt",
+      "bytes": 52,
+      "sha256": "10a11a3dc66e1c4e55bc974ff5404bfcbdb1b0ac88fd9786ab05c4aa1e032a1c"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/test_auto_detection.py",
+      "destination": "code/calibration/test_auto_detection.py",
+      "bytes": 9081,
+      "sha256": "c8c299b91027d41c4145b98237fd6aa80a66a63f6706d3e9b339312db4497bc5"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/test_calibration.py",
+      "destination": "code/calibration/test_calibration.py",
+      "bytes": 10412,
+      "sha256": "d4537bccad7753b3fd3bd653768a22a18c71476cea66e113b218d03ca435fe45"
+    },
+    {
+      "source": "UROP2100/Mglove/code/calibration/validation.py",
+      "destination": "code/calibration/validation.py",
+      "bytes": 6914,
+      "sha256": "24767b5834395eaa71803275adc772fd45f1601b1e75d7ca4025212b764aff59"
     }
-  ]
+  ],
+  "last_import_date": "2026-11-03"
 }

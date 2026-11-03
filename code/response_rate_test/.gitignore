@@ -1,0 +1,9 @@
+data/
+results/
+legacy_criterion/
+test_config*.json
+__pycache__/
+*.pyc
+
+# Track imported historical configurations used by offline tests.
+!test_config*.json

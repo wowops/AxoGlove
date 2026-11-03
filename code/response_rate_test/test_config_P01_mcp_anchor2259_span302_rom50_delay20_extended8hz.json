@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "test_name": "Mglove servo-shaft highest 20 ms phase-derived response frequency",
+  "participant": "P01",
+  "condition": "assembled-bench-unworn",
+  "supply_voltage_v": 7.4,
+  "required_rom_percent": 50,
+  "formal_peak_to_peak_rom_fraction": 0.5,
+  "preflight_peak_to_peak_rom_fraction": 0.5,
+  "preflight_frequency_hz": 0.5,
+  "formal_start_frequency_hz": 2.0,
+  "coarse_factor": 1.25,
+  "frequency_resolution_hz": 0.05,
+  "maximum_frequency_hz": 8.0,
+  "transient_cycles": 2,
+  "analysis_cycles": 5,
+  "repeats": 3,
+  "tracking_criterion": "delay20",
+  "decision_policy": {
+    "sweep_response_retries": 0,
+    "candidate_statistic": "median_of_three_cutoffs",
+    "confirmation_trials": 3,
+    "confirmation_passes_required": 2,
+    "invalid_retries": 1
+  },
+  "pass_criteria": {
+    "amplitude_ratio_min": 0.9,
+    "amplitude_ratio_max": 1.1,
+    "max_abs_phase_derived_delay_ms": 20.0,
+    "max_phase_aligned_nrmse_of_peak_to_peak": 0.1,
+    "max_dropout_pct": 1.0,
+    "max_hold_drift_counts": 25
+  },
+  "firmware": {
+    "expected_banner": "Mglove response_rate_test v4.1",
+    "debug_baud": 115200,
+    "servo_baud": 1000000,
+    "speed_unit": "encoder_counts_per_second",
+    "test_speed_raw": 4095,
+    "center_speed_raw": 300,
+    "test_acc_raw": 0,
+    "center_acc_raw": 5,
+    "test_torque_limit": 1000,
+    "hold_torque_limit": 300,
+    "heartbeat_timeout_ms": 500
+  },
+  "dofs": {
+    "mcp": {
+      "dof": "mcp",
+      "servo_id": 2,
+      "participant": "P01",
+      "low_raw": 1957,
+      "high_raw": 2259,
+      "center_raw": 2108,
+      "span_raw": 302,
+      "formal_amplitude_raw": 75,
+      "preflight_amplitude_raw": 75,
+      "valid_trials": 5,
+      "source_result_dir": "E:\\university\\projects\\UROP2100\\Mglove\\code\\human_rom_test\\results\\P01_mcp_20260912_205129",
+      "source_data_dir": "E:\\university\\projects\\UROP2100\\Mglove\\code\\human_rom_test\\data\\P01\\worn-isolated_mcp_20260912_205129",
+      "source_rom_joint_min_median_raw": 2922,
+      "source_rom_joint_max_median_raw": 2620,
+      "manual_range_reanchor": {
+        "method": "source_span_with_manually_witnessed_subset",
+        "anchor_high_raw": 2259,
+        "witnessed_low_raw": 1740,
+        "source_rom_low_raw": 2620,
+        "source_rom_high_raw": 2922,
+        "source_rom_span_raw": 302,
+        "measured_via": "response_rate_test v4 H p2, torque-off manual movement",
+        "witnessed_low_source_config": "test_config_P01_mcp_anchor2265_span302.json",
+        "anchor_high_measured_via": "response_rate_test v4 H p2, idle st=0, COM8, repeated 2259",
+        "assembly_unchanged_confirmed_by_operator": true,
+        "meaning": "conservative_servo_test_interval_not_new_human_rom"
+      }
+    }
+  },
+  "selected_dofs": ["mcp"],
+  "prepared_at": "2026-09-12T21:55:59.213373+08:00",
+  "reanchored_at": "2026-09-14T14:37:23+08:00"
+}

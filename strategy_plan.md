@@ -391,6 +391,6 @@
 - 原始团队计划：[Exo_Glove_Plan_Typing.pptx](docs/local_sources.md)，第 1 页年度安排、第 2 页技术路线与交接。
 - 当前工程描述：[AxoGlove_v1/README.md](docs/local_sources.md)。其中的架构描述用于提醒核对实际版本，不代表已核验实物能力。
 - 既有控制基础：[finger_main.ino](code/finger_main/finger_main.ino)、[finger_host.py](code/finger_main/host/finger_host.py) 及 [joint_calibration.py](code/finger_main/host/joint_calibration.py)。
-- 既有实验基础：[three_dof_decoupling.ino](docs/local_sources.md)、[human_rom_test](docs/local_sources.md)、[response_rate_test](docs/local_sources.md)。
-- 当前尺寸标定：[calibration/core.py](docs/local_sources.md) 的输出类型是 `mglove_linkage_length_calibration`；与关节角读取器要求的 `mglove_joint_calibration` 需要明确区分。
+- 既有实验基础：[three_dof_decoupling.ino](code/three_dof_decoupling/three_dof_decoupling.ino)、[human_rom_test](code/human_rom_test/README.md)、[response_rate_test](code/response_rate_test/README.md)。
+- 当前尺寸标定：[calibration/core.py](code/calibration/core.py) 的输出类型是 `mglove_linkage_length_calibration`；与关节角读取器要求的 `mglove_joint_calibration` 需要明确区分。
 - Losey DP, Blumenschein LH, Clark JP, O’Malley MK. Improving short-term retention after robotic training by leveraging fixed-gain controllers. 2019. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31523451/)。这是其他运动任务的原始实验，仅为比较设计和保持评价提供参考。

@@ -1,0 +1,36 @@
+{
+  "bench_verified": false,
+  "physical_estop_verified": false,
+  "board": "Mega2560",
+  "servo_family": "STS3032",
+  "supply_voltage_v": 7.4,
+  "servo_ids": {
+    "pip": 1,
+    "mcp": 2,
+    "side": 3
+  },
+  "side_sign": 1,
+  "speed_limit_counts_s": null,
+  "decoupling_positions": {
+    "mcp": {
+      "direction": 1,
+      "target_amplitude_counts": 200,
+      "previous_rom_span_counts": 312
+    },
+    "pip": {
+      "direction": 1,
+      "target_amplitude_counts": 120,
+      "previous_rom_span_counts": 250
+    },
+    "side": {
+      "direction": 1,
+      "target_amplitude_counts": 120,
+      "previous_rom_span_counts": 252
+    }
+  },
+  "torque_limits": {
+    "mcp": {"active": null, "hold": null},
+    "pip": {"active": null, "hold": null},
+    "side": {"active": null, "hold": null}
+  }
+}

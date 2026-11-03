@@ -1,0 +1,6 @@
+participant,condition,consent_confirmed,ethics_protocol_id,warmup_completed,torque_off_confirmed,velcro_position_mm,marker_slip,ring_slip,pain,numbness,pinching,abnormal_resistance,session_completed,notes
+P01,worn-isolated,,,,,,,,,,,,,
+P02,worn-isolated,,,,,,,,,,,,,
+P03,worn-isolated,,,,,,,,,,,,,
+P04,worn-isolated,,,,,,,,,,,,,
+P05,worn-isolated,,,,,,,,,,,,,

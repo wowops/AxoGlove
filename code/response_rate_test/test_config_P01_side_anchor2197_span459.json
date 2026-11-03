@@ -1,0 +1,80 @@
+{
+  "schema_version": 2,
+  "test_name": "Mglove servo-shaft highest stable tracking frequency",
+  "participant": "P01",
+  "condition": "assembled-bench-unworn",
+  "supply_voltage_v": 7.4,
+  "formal_peak_to_peak_rom_fraction": 0.8,
+  "preflight_peak_to_peak_rom_fraction": 0.2,
+  "preflight_frequency_hz": 0.5,
+  "formal_start_frequency_hz": 1.0,
+  "coarse_factor": 1.25,
+  "frequency_resolution_hz": 0.05,
+  "maximum_frequency_hz": 5.0,
+  "transient_cycles": 2,
+  "analysis_cycles": 5,
+  "repeats": 3,
+  "decision_policy": {
+    "sweep_response_retries": 0,
+    "candidate_statistic": "median_of_three_cutoffs",
+    "confirmation_trials": 3,
+    "confirmation_passes_required": 2,
+    "invalid_retries": 1
+  },
+  "pass_criteria": {
+    "amplitude_ratio_min": 0.9,
+    "amplitude_ratio_max": 1.1,
+    "max_phase_lag_deg": 20.0,
+    "max_nrmse_of_peak_to_peak": 0.1,
+    "max_dropout_pct": 1.0,
+    "max_hold_drift_counts": 25
+  },
+  "firmware": {
+    "expected_banner": "Mglove response_rate_test v4",
+    "debug_baud": 115200,
+    "servo_baud": 1000000,
+    "speed_unit": "encoder_counts_per_second",
+    "test_speed_raw": 4095,
+    "center_speed_raw": 300,
+    "test_acc_raw": 0,
+    "center_acc_raw": 5,
+    "test_torque_limit": 1000,
+    "hold_torque_limit": 300,
+    "heartbeat_timeout_ms": 500
+  },
+  "dofs": {
+    "side": {
+      "dof": "side",
+      "servo_id": 3,
+      "participant": "P01",
+      "low_raw": 1738,
+      "high_raw": 2197,
+      "center_raw": 1968,
+      "span_raw": 459,
+      "formal_amplitude_raw": 183,
+      "preflight_amplitude_raw": 45,
+      "endpoint_1_median_raw": 2274,
+      "endpoint_2_median_raw": 1815,
+      "valid_trials": 4,
+      "source_result_dir": "E:\\university\\projects\\UROP2100\\Mglove\\code\\human_rom_test\\results\\P01_side_20260824_212944",
+      "source_data_dir": "E:\\university\\projects\\UROP2100\\Mglove\\code\\human_rom_test\\data\\P01\\worn-isolated_side_20260824_212944",
+      "source_rom_joint_min_median_raw": null,
+      "source_rom_joint_max_median_raw": null,
+      "manual_range_reanchor": {
+        "method": "source_span_with_firmware_witnessed_subset",
+        "anchor_high_raw": 2197,
+        "witnessed_low_raw": 1738,
+        "source_rom_low_raw": 1815,
+        "source_rom_high_raw": 2274,
+        "source_rom_span_raw": 459,
+        "measured_via": "response_rate_test v4 F ap for ID 3, controlled firmware motion",
+        "meaning": "conservative_servo_test_interval_not_new_human_rom"
+      }
+    }
+  },
+  "selected_dofs": [
+    "side"
+  ],
+  "prepared_at": "2026-09-11T22:21:00.036015+08:00",
+  "reanchored_at": "2026-09-13T19:55:45.360368+08:00"
+}
