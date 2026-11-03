@@ -1,0 +1,8 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.ino text eol=lf
+*.json text eol=lf
+
+# Preserve imported baseline bytes recorded in the source manifest.
+code/finger_main/** -text

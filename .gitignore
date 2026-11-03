@@ -1,0 +1,56 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+
+# Credentials and local hardware settings
+*.pem
+*.key
+*.local.json
+credentials*.json
+secrets*
+
+# Raw participant data and experiment outputs
+**/data/
+**/raw_data/
+**/sessions/
+**/participants.csv
+**/results/
+*.log
+
+# Large historical artifacts and media
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mov
+*.avi
+*.SLDPRT
+*.SLDASM
+*.sldprt
+*.sldasm
+*.stl
+*.step
+*.stp
+
+# Build products
+build/
+dist/
+*.hex
+*.elf
+*.bin
+*.aux
+*.out
+*.toc
+*.synctex.gz
