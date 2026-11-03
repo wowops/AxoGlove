@@ -54,3 +54,6 @@ dist/
 *.out
 *.toc
 *.synctex.gz
+
+# Archived original experiment records
+**/legacy_originals/

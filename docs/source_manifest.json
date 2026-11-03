@@ -38,12 +38,6 @@
       "sha256": "98cc1a0f03939319fac737cde9e75fa4a10ab30b9463438e03c148eaada152c2"
     },
     {
-      "source": "UROP2100/Mglove/code/human_rom_test/legacy_originals/P01/worn-isolated_side_20260824_212944/metadata.json",
-      "destination": "code/human_rom_test/legacy_originals/P01/worn-isolated_side_20260824_212944/metadata.json",
-      "bytes": 1703,
-      "sha256": "450a49eed9f693e3d65133e6c5ec62bfefc6ae65f40ab5124913cb9f4f972d96"
-    },
-    {
       "source": "UROP2100/Mglove/code/human_rom_test/migrate_legacy_side_to_five_cycles.py",
       "destination": "code/human_rom_test/migrate_legacy_side_to_five_cycles.py",
       "bytes": 9936,
