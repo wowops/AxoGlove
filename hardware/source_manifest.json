@@ -1,0 +1,228 @@
+{
+  "import_date": "2026-11-03",
+  "assembly": "hardware/solidworks/Exo-glove_v5/Exo-glove_v5.SLDASM",
+  "files": [
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/base_bearing.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/base_bearing.SLDPRT",
+      "bytes": 66618,
+      "sha256": "8c3468c12165b2e959ea2cef521c02234540bc21610e456815ff9d8376fd2a75"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/big_pulley_part.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/big_pulley_part.SLDPRT",
+      "bytes": 160709,
+      "sha256": "7cde8b3768138fef26ed7a3f89f5f4b0f6f167c9e294506b8f353d073f94d82e"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/big_pulley_part_ad.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/big_pulley_part_ad.SLDPRT",
+      "bytes": 164947,
+      "sha256": "6452ed13edf190340d702bf6057d81a7581679a3f8bf76930249c03c81c316f6"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/Exo-glove_v5.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/Exo-glove_v5.SLDASM",
+      "bytes": 763755,
+      "sha256": "7f8f5c24a9ca6650b8f4dc3901ca7afafc6413da5652affbcf9ddb92c8c5ba54"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/FastenerRH.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/FastenerRH.SLDPRT",
+      "bytes": 234536,
+      "sha256": "62d47912ea2b9fa47c5a424703989f1587e1608c4ca48227fb4d13eaa254b371"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/hat.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/hat.SLDPRT",
+      "bytes": 81879,
+      "sha256": "cb51eb3179e6415038d1d3b201696273b1eec92e06e035c5e6db849a2414626c"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/hook.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/hook.SLDPRT",
+      "bytes": 125389,
+      "sha256": "8205ad3b8fdaea3c033b6b0b77faff65eb19715431aece093c197b9e5bff4bf5"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/index.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/index.SLDASM",
+      "bytes": 233941,
+      "sha256": "23d1f301da8f1e2208a47857c1f8b9a22475bf10ba311e29a01395730aef6637"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/index_assembly.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/index_assembly.SLDASM",
+      "bytes": 483832,
+      "sha256": "351bbdd7ccbd6a2b575eb6509a53ef448c23129d879da3c8e317a336d0c4b395"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/index_distal.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/index_distal.SLDPRT",
+      "bytes": 270176,
+      "sha256": "f5e24ad002908fbf1b7cd647eeb9088901197cfcf33d6555d11f6efffbf3f384"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/index_mid.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/index_mid.SLDPRT",
+      "bytes": 141864,
+      "sha256": "7b6cf69b1dff2b8017b60074a1054a43032e540ef7ae61c3fa6ebf0f84f470f1"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/index_module_base.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/index_module_base.SLDPRT",
+      "bytes": 211946,
+      "sha256": "33052621a9b9521a89ddfdcac1150391c69bd7982a639ae9cd9f69b890370fb7"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/link.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/link.SLDASM",
+      "bytes": 144311,
+      "sha256": "06e733dcb51391f7df55f730e51cd3c7bf5754530e0c8725652c3499d0b3fbc0"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/link_AD.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/link_AD.SLDASM",
+      "bytes": 154415,
+      "sha256": "3be4af0fcae855b521cefd782901d73ec757bf20371ec1fae4ff55ff3950d529"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/little_middle.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/little_middle.SLDPRT",
+      "bytes": 140090,
+      "sha256": "145ba08048b5f0591f00e44e0b6f8d23d1db4ba06453ecdd3bde085b11b0d37e"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/little_middle_ad.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/little_middle_ad.SLDPRT",
+      "bytes": 159470,
+      "sha256": "bbca135fb18b532946fce19a2655adc75ec61735f8d5e70d92e52df9777abc30"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/little_proximal.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/little_proximal.SLDPRT",
+      "bytes": 103529,
+      "sha256": "324dded7c211f72fd9551968d1437aa31f968daa0ef57277bd0fad13d8bb8859"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/magnet.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/magnet.SLDPRT",
+      "bytes": 51194,
+      "sha256": "9f240abe6977e276bd97402e390783481ae88d512c4ddec3a7156cee79924c0d"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/motor.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/motor.SLDPRT",
+      "bytes": 189218,
+      "sha256": "2c122668a814eca7d8cbb45472d78b7620c2101bbcb9618d09a3780e424b170a"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/motor0.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/motor0.SLDASM",
+      "bytes": 126885,
+      "sha256": "8e2190bcb8648d13796faa6624a6d2bb0610ea1227c7454739e171afce6d1351"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/motor1.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/motor1.SLDASM",
+      "bytes": 124639,
+      "sha256": "cb42c02cc1c4f9c122cd7310e061f81ea53ca672dd2b1453efe69f9f5d9583d0"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/motor_assembly.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/motor_assembly.SLDASM",
+      "bytes": 367275,
+      "sha256": "46c15d71651c6a534510e0f39f8d1f89bec53e7c868bacbdf8042b45970f4e7e"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/motor_base.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/motor_base.SLDPRT",
+      "bytes": 551416,
+      "sha256": "8ca82b169a4c564631325c3dff84f71e65fe95d6a6a3f1ba50f3dde5d854a5ea"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/motor_group1.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/motor_group1.SLDASM",
+      "bytes": 181840,
+      "sha256": "73458aab3d6bd4025f8cb11e475d9104bc49d38c9a1f94d4c180752ee780524e"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/motor_group2.SLDASM",
+      "destination": "hardware/solidworks/Exo-glove_v5/motor_group2.SLDASM",
+      "bytes": 137974,
+      "sha256": "ddf65e6abd7a0648f74a5429729ce3a987e4f3db0d98e40e715261a3cecc9d50"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/motor_pulley.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/motor_pulley.SLDPRT",
+      "bytes": 139671,
+      "sha256": "02693bda8b00cffb758c7c155f78824d06bf602a2b56cfc81355091d8bc6efef"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/proximal.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/proximal.SLDPRT",
+      "bytes": 137643,
+      "sha256": "02099281505bdfaa52146843889bf1c42850ba6b61c338a3c0053f7b2af685d8"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/screw_shaft1.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/screw_shaft1.SLDPRT",
+      "bytes": 46129,
+      "sha256": "f2ab7618e05c038c7e189c615a7ba1d958eb848288b139eec3be686403549ade"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/screw_shaft2.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/screw_shaft2.SLDPRT",
+      "bytes": 46525,
+      "sha256": "13f29acaa6a80c8f8bf36b22b4cf594b553abeb57970fb1f55b7acfd43caa2db"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/screw_shaft3.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/screw_shaft3.SLDPRT",
+      "bytes": 45568,
+      "sha256": "51b6bca0f2d7af75c6ff36b22dcedf00d2e3f22c6424dadddf02cbbe96314c6e"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/screw_shaft4.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/screw_shaft4.SLDPRT",
+      "bytes": 45667,
+      "sha256": "3fecd6262ba92e82b9cd59df6de08d5f8cab323c09b9270ec8cb391a5b4a875d"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/spring.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/spring.SLDPRT",
+      "bytes": 69027,
+      "sha256": "d4dcae972ed2801959ce91cac5f7768919f3f0e1668d523cf49d8cc91766e526"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/steering_wheel.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/steering_wheel.SLDPRT",
+      "bytes": 63010,
+      "sha256": "98a774158b1499c9c76afd59babd3bcd6899aa0a15321a9b2f1b1b74d1552b86"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/top_bearing.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/top_bearing.SLDPRT",
+      "bytes": 66025,
+      "sha256": "306452ad7ecb39f85bb1ba55f8c1a8cf48489fa8e3b6c3ba4e35cea46b9d5bd6"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/top_fix.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/top_fix.SLDPRT",
+      "bytes": 133954,
+      "sha256": "ee679151dd8c276300714f068bca2d4e4a38c6a846bc26e73ca37c005bb4b74a"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/wheel.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/wheel.SLDPRT",
+      "bytes": 167514,
+      "sha256": "5c43a8a0eb766067334d7a47740f7180df76484664d0e9ae552318d3509dcb7c"
+    },
+    {
+      "source": "UROP3200/AxoGlove_v1/Exo-glove_v5/wire_shaft.SLDPRT",
+      "destination": "hardware/solidworks/Exo-glove_v5/wire_shaft.SLDPRT",
+      "bytes": 36948,
+      "sha256": "fab641665950d051ba24dd619382998d7bb85875b8b0da5bff6feff7c6ebae57"
+    }
+  ]
+}

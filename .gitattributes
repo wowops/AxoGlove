@@ -10,3 +10,11 @@ code/human_rom_test/** -text
 code/response_rate_test/** -text
 code/three_dof_decoupling/** -text
 code/calibration/** -text
+
+# SolidWorks documents are binary.
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.sldprt binary
+*.sldasm binary
+*.slddrw binary

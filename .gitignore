@@ -57,3 +57,11 @@ dist/
 
 # Archived original experiment records
 **/legacy_originals/
+
+# Track SolidWorks source files in the hardware directory.
+!hardware/solidworks/**/*.SLDPRT
+!hardware/solidworks/**/*.SLDASM
+!hardware/solidworks/**/*.SLDDRW
+!hardware/solidworks/**/*.sldprt
+!hardware/solidworks/**/*.sldasm
+!hardware/solidworks/**/*.slddrw
