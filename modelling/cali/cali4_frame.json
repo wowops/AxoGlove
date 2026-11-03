@@ -1,0 +1,145 @@
+{
+  "schema_version": 2,
+  "kind": "frame_geometry_extraction",
+  "image": "D:\\OneDrive\\projects\\Exo-glove\\paper\\article_main\\modelling\\cali\\cali4.png",
+  "image_size_px": [
+    889,
+    699
+  ],
+  "scale": {
+    "rulers": [
+      "AB",
+      "IJ"
+    ],
+    "ab_given_mm": 14.14,
+    "ij_given_mm": 21.35,
+    "ab_measured_px": 56.30801477084338,
+    "ij_measured_px": 80.13234979601683,
+    "ab_measured_mm": 14.571190957320857,
+    "ij_measured_mm": 20.73636897852763,
+    "ab_rel_err": 0.030494409994402852,
+    "ij_rel_err": -0.028741499834771526,
+    "scale_mm_per_px_from_AB": 0.25111878047104896,
+    "scale_mm_per_px_from_IJ": 0.2664342185690061,
+    "scale_split_rel": -0.057482999669543115,
+    "scale_mm_per_px_averaged": 0.25877649952002757
+  },
+  "joint_line": {
+    "definition": "line through C (PIP) and F (MCP)",
+    "C_px": [
+      219.20982142857142,
+      360.7544642857143
+    ],
+    "F_px": [
+      392.9438943894389,
+      385.6897689768977
+    ],
+    "distal_hat_px": [
+      -0.989856632417925,
+      -0.1420698675238522
+    ],
+    "dorsal_hat_px": [
+      0.1420698675238522,
+      -0.989856632417925
+    ],
+    "dorsal_side_note": "C_to_F_proximal"
+  },
+  "detected_counts": {
+    "blue": 6,
+    "red": 3,
+    "orange": 4
+  },
+  "marker_sources": {
+    "B": "blue:0",
+    "A": "blue:1",
+    "D": "blue:2",
+    "J": "blue:3",
+    "I": "blue:4",
+    "K": "blue:5",
+    "G": "red:0",
+    "C": "red:1",
+    "F": "red:2"
+  },
+  "frame_vectors_mm": {
+    "CB": {
+      "length_mm": 11.170259455667402,
+      "axial_mm": 5.4643540679971805,
+      "radial_mm": 9.742460209130426,
+      "x_local_mm": 5.4643540679971805,
+      "y_local_mm": 9.742460209130426,
+      "length_px": 43.16566410159242,
+      "axial_px": 21.116114013955414,
+      "radial_px": 37.648164447701035,
+      "angle_to_dorsal_deg": 29.287208581721238
+    },
+    "CD": {
+      "length_mm": 11.913158476887444,
+      "axial_mm": -3.4201166695287037,
+      "radial_mm": 11.411667137725628,
+      "x_local_mm": -3.4201166695287037,
+      "y_local_mm": 11.411667137725628,
+      "length_px": 46.036477419640825,
+      "axial_px": -13.216488652842333,
+      "radial_px": 44.09854511090348,
+      "angle_to_dorsal_deg": -16.683657862277336
+    },
+    "FJ": {
+      "length_mm": 27.995678065032667,
+      "axial_mm": 23.466873939016928,
+      "radial_mm": 15.266427802575144,
+      "x_local_mm": 23.466873939016928,
+      "y_local_mm": 15.266427802575144,
+      "length_px": 108.18477766318958,
+      "axial_px": 90.68394534489308,
+      "radial_px": 58.99464530546996,
+      "angle_to_dorsal_deg": 56.95389412918297
+    },
+    "FK": {
+      "length_mm": 35.65578462912942,
+      "axial_mm": 1.3650736390414098,
+      "radial_mm": 35.62964427943192,
+      "x_local_mm": 1.3650736390414098,
+      "y_local_mm": 35.62964427943192,
+      "length_px": 137.78602266922582,
+      "axial_px": 5.27510667148414,
+      "radial_px": 137.6850075084752,
+      "angle_to_dorsal_deg": 2.1940921536851645
+    }
+  },
+  "point_coords_local_mm": {
+    "B": {
+      "x_local_mm": 5.4643540679971805,
+      "y_local_mm": 9.742460209130426,
+      "axial_mm": 5.4643540679971805,
+      "radial_mm": 9.742460209130426,
+      "length_mm": 11.170259455667402
+    },
+    "D": {
+      "x_local_mm": -3.4201166695287037,
+      "y_local_mm": 11.411667137725628,
+      "axial_mm": -3.4201166695287037,
+      "radial_mm": 11.411667137725628,
+      "length_mm": 11.913158476887444
+    },
+    "J": {
+      "x_local_mm": 23.466873939016928,
+      "y_local_mm": 15.266427802575144,
+      "axial_mm": 23.466873939016928,
+      "radial_mm": 15.266427802575144,
+      "length_mm": 27.995678065032667
+    },
+    "K": {
+      "x_local_mm": 1.3650736390414098,
+      "y_local_mm": 35.62964427943192,
+      "axial_mm": 1.3650736390414098,
+      "radial_mm": 35.62964427943192,
+      "length_mm": 35.65578462912942
+    }
+  },
+  "all_rod_lengths_mm": {
+    "AD": 14.999331999474744,
+    "AB": 14.571190957320857,
+    "IK": 20.468084943416653,
+    "IJ": 20.73636897852763
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "_comment": "Installation constants measured from cali4.png via modelling/cali/extract_frame_geometry.py. Dual-ruler scale: AB=14.14 mm, IJ=21.35 mm, averaged 0.2588 mm/px (ruler split -5.75%). Frame: joint line C->F, +x = distal (finger extension), +y = dorsal. Feeds linkage_unified_optimization.py --install-from. Source: cali/cali4_frame.json.",
+  "_source_image": "paper/article_main/modelling/cali/cali4.png",
+  "_rulers": {"AB_mm": 14.14, "IJ_mm": 21.35},
+  "_scale_mm_per_px": 0.2588,
+  "MCP": {
+    "s": [1.37, 35.63],
+    "p0": [23.47, 15.27]
+  },
+  "PIP": {
+    "s": [-3.42, 11.41],
+    "p0": [5.46, 9.74]
+  }
+}

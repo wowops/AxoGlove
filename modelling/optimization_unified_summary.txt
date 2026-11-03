@@ -1,0 +1,59 @@
+==============================================================================
+Exo-glove - unified linkage parameter synthesis
+==============================================================================
+
+--- MCP (F-K-I-J) ---
+  installation constants (pre-determined)
+    O (joint centre)  = (0.00, 0.00)
+    s (actuator pivot)= (0.00, 35.28)
+    |O-s| (base)      = 35.2800 mm
+    p0 (pin @ q=0)    = (68.70, 14.60) mm
+    R (output arm)    = 70.2343 mm
+  target flexion ROM  = [0, 73] deg
+  design variables    = L_IK (a), L_JI (b)
+  step 1 analytic seed (extreme-position synthesis)
+    d(q) range over ROM : [71.7451, 102.5280] mm
+    a* = 15.3915 mm,  b* = 87.1365 mm
+  step 2 grid search    : 3081 / 52041 feasible (hard guard)
+    OPTIMUM (max transmission quality): L_IK = 56.00 mm, L_JI = 66.00 mm
+      inner angle gamma : [71.51, 114.11] deg
+      input sweep phi   : 78.61 deg
+      fine re-check     : gamma [71.51, 114.11], phi span 78.61 deg
+  engineering check (transmission angle >= 40 deg): 1398 / 52041 feasible
+    ROBUST (min a)      : L_IK = 56.00 mm, L_JI = 66.00 mm
+      inner angle gamma : [71.51, 114.11] deg
+      input sweep phi   : 78.61 deg
+  best attainable transmission quality over the full ROM:
+      min(gamma, 180-gamma) = 65.89 deg  at L_IK=56.00 mm, L_JI=66.00 mm
+      (gamma range [71.51, 114.11] deg, phi span 78.61 deg)
+  reference point (index_m2.py) : L_IK = 19.50, L_JI = 21.33 mm
+      covers full target ROM : NO
+      max reachable flexion  : 0.0 deg (target 73 deg)
+
+--- PIP (D-A-B-C) ---
+  installation constants (pre-determined)
+    O (joint centre)  = (0.00, 0.00)
+    s (actuator pivot)= (-3.04, 10.63)
+    |O-s| (base)      = 11.0562 mm
+    p0 (pin @ q=0)    = (5.49, 21.02) mm
+    R (output arm)    = 21.7251 mm
+  target flexion ROM  = [0, 86] deg
+  design variables    = L_AD (a), L_AB (b)
+  step 1 analytic seed (extreme-position synthesis)
+    d(q) range over ROM : [13.4430, 28.4482] mm
+    a* = 7.5026 mm,  b* = 20.9456 mm
+  step 2 grid search    : 17238 / 52041 feasible (hard guard)
+    OPTIMUM (max transmission quality): L_AD = 15.75 mm, L_AB = 15.75 mm
+      inner angle gamma : [50.52, 129.14] deg
+      input sweep phi   : 120.90 deg
+      fine re-check     : gamma [50.52, 129.14], phi span 120.90 deg
+  engineering check (transmission angle >= 40 deg): 912 / 52041 feasible
+    ROBUST (min a)      : L_AD = 15.75 mm, L_AB = 15.75 mm
+      inner angle gamma : [50.52, 129.14] deg
+      input sweep phi   : 120.90 deg
+  best attainable transmission quality over the full ROM:
+      min(gamma, 180-gamma) = 50.52 deg  at L_AD=15.75 mm, L_AB=15.75 mm
+      (gamma range [50.52, 129.14] deg, phi span 120.90 deg)
+  reference point (linkss3.4.py) : L_AD = 13.87, L_AB = 13.79 mm
+      covers full target ROM : NO
+      max reachable flexion  : 80.0 deg (target 86 deg)

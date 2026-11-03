@@ -1,0 +1,12 @@
+{
+  "_comment": "cali4.png marker map. Detection order = left-to-right (sorted by cx). Blue dots: B(204,320) A(216,267) D(238,319) J(312,315) I(330,237) K(406,249). Red dots: G(131,344) C(219,359) F(393,385). G is the fingertip reference, not used by the extractor.",
+  "blue:0": "B",
+  "blue:1": "A",
+  "blue:2": "D",
+  "blue:3": "J",
+  "blue:4": "I",
+  "blue:5": "K",
+  "red:0": "G",
+  "red:1": "C",
+  "red:2": "F"
+}

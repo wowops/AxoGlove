@@ -1,0 +1,103 @@
+{
+  "ImportedOn": "2026-11-03",
+  "SourceRoot": "E:\\university\\projects\\UROP3200\\article_main\\modelling",
+  "FileCount": 19,
+  "TotalBytes": 13425790.0,
+  "Files": [
+    {
+      "Path": "anim_mcp_flexion.gif",
+      "Bytes": 1098201,
+      "SHA256": "A03373E3E57603E23FF5B3ED2290CC98E83CC8525C3DFBDEF2EB2543E4A27E14"
+    },
+    {
+      "Path": "anim_pip_flexion.gif",
+      "Bytes": 870178,
+      "SHA256": "849E791A82BFEE73F2E35D227417B4B94A88B46DF32B776D8D30AB624392B6D7"
+    },
+    {
+      "Path": "animate_linkage.py",
+      "Bytes": 24955,
+      "SHA256": "215C517590DF6F354D44961F37E645CBB104D55B97212AA2E197050BE57A0050"
+    },
+    {
+      "Path": "install_from_cali4.json",
+      "Bytes": 627,
+      "SHA256": "F97157862272549681EA9768517AC8875ECC0D56EE3323538F5AD60FF6AA00B4"
+    },
+    {
+      "Path": "linkage_unified_optimization.py",
+      "Bytes": 31994,
+      "SHA256": "1167FF27976C6B60E7A1CDD0E6312F99EC4699DE51C8361F131456BCDFD4ADA1"
+    },
+    {
+      "Path": "mcp_pip_io_rom.pdf",
+      "Bytes": 37981,
+      "SHA256": "8EBEF518CD35746081230BDF1EA36959AE86E8AAAC8E251A7BFD4720A0DC3636"
+    },
+    {
+      "Path": "mcp_pip_io_rom.png",
+      "Bytes": 180485,
+      "SHA256": "3E2D429A81EA0AF387282DA31D00CF04E0FB2B6A0C84B905A4F9FD776645EEEE"
+    },
+    {
+      "Path": "mcp_pip_parameter_search.pdf",
+      "Bytes": 118908,
+      "SHA256": "D74F14580574C0EEBED6CAD20BD89DEE9843FDC4926C860E152A1F428AEDFD6D"
+    },
+    {
+      "Path": "mcp_pip_parameter_search.png",
+      "Bytes": 173478,
+      "SHA256": "7C96DC595BED16FC6F66D5BD5D39D588C8AEA734E10488A7A660F819AB639D73"
+    },
+    {
+      "Path": "MODELLING_SECTION_v2.md",
+      "Bytes": 26297,
+      "SHA256": "D599023EF7A2FCBC025DC366697AF5E32990678FBBA3E8DAF02DB04C12B9CC74"
+    },
+    {
+      "Path": "optimization_unified_results.json",
+      "Bytes": 8972375,
+      "SHA256": "BA054BB1775DEC7C16437AD679C8C811FE3CE20E3D5D8232AD1B9ED934687D99"
+    },
+    {
+      "Path": "optimization_unified_summary.txt",
+      "Bytes": 2895,
+      "SHA256": "FB9AD4C4AB08AA5EDB68FA16F694117C36B8D8F29BB1497F71C66E2AA2FB4D1A"
+    },
+    {
+      "Path": "cali/cali4_frame_overlay.png",
+      "Bytes": 999860,
+      "SHA256": "004F040953E5FB4BC4D711DC1EC91C2D4DDC513665E041002B2A4F76A3E03BA4"
+    },
+    {
+      "Path": "cali/cali4_frame.json",
+      "Bytes": 4167,
+      "SHA256": "236660F8B7B1FBB121A4CA6D31AF84ACD939362E1A59ABDC7C1E4D0F08CC1BAA"
+    },
+    {
+      "Path": "cali/cali4_map.json",
+      "Bytes": 419,
+      "SHA256": "A6CA6AD2392E770DE83AD94B9658B0D34693AECFE19B56D9BDEFD31179E6B469"
+    },
+    {
+      "Path": "cali/cali4_profile.json",
+      "Bytes": 1149,
+      "SHA256": "CDB3A4BAF783E93D3E542E84CCD92C6E706A5F1139E5EA85A5E9D96D3F499230"
+    },
+    {
+      "Path": "cali/cali4.png",
+      "Bytes": 851222,
+      "SHA256": "EEB11E1FAF0056242DB1AA098C48E7FBAF029D15EB5662CE971191691D12A28C"
+    },
+    {
+      "Path": "cali/extract_frame_geometry.py",
+      "Bytes": 28315,
+      "SHA256": "F3025654382CEA539540223B8EA1DD01F6403F026D2ADE0A53E679114ED59DA0"
+    },
+    {
+      "Path": "cali/measured_installation.json",
+      "Bytes": 2284,
+      "SHA256": "2555548FE268A2903D27D1AA03BDDAD3D4CD6149BD16EDEF80AA35A42D649C0B"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "image": "D:\\OneDrive\\projects\\Exo-glove\\paper\\article_main\\modelling\\cali\\cali4.png",
+  "image_size_px": [
+    889,
+    699
+  ],
+  "scale_mm_per_px": 0.25877649952002757,
+  "ruler": {
+    "pairs": [
+      ["A", "B"],
+      ["I", "J"]
+    ],
+    "color": "blue",
+    "length_mm_input": {
+      "AB": 14.14,
+      "IJ": 21.35
+    },
+    "length_px_measured": {
+      "AB": 56.30801477084338,
+      "IJ": 80.13234979601683
+    },
+    "scale_mm_per_px_from_AB": 0.25111878047104896,
+    "scale_mm_per_px_from_IJ": 0.2664342185690061,
+    "scale_split_rel": -0.057482999669543115,
+    "note": "dual-ruler average (AB + IJ), extracted by extract_frame_geometry.py"
+  },
+  "model_frame": {
+    "description": "+x = from F to C (toward the fingertip, distal); +y = perpendicular, pointing dorsal (up in photo).",
+    "u_x_photo": [
+      -0.989856632417925,
+      -0.1420698675238522
+    ],
+    "u_y_photo": [
+      0.1420698675238522,
+      -0.989856632417925
+    ],
+    "joint_centers_px": {
+      "C_px": [
+        219.20982142857142,
+        360.7544642857143
+      ],
+      "F_px": [
+        392.9438943894389,
+        385.6897689768977
+      ]
+    },
+    "CF_length_px": 175.52186084056448,
+    "CF_length_mm": 45.42932676237823
+  },
+  "markers_px": {
+    "blue": {
+      "B": [203.657, 320.488],
+      "A": [216.059, 265.563],
+      "D": [238.557, 318.981],
+      "J": [311.561, 314.41],
+      "I": [329.168, 236.236],
+      "K": [407.283, 248.652]
+    },
+    "red": {
+      "G": [130.351, 344.364],
+      "C": [219.21, 360.754],
+      "F": [392.944, 385.69]
+    }
+  },
+  "vectors_mm": {
+    "CB": [5.4643540679971805, 9.742460209130426],
+    "CD": [-3.4201166695287037, 11.411667137725628],
+    "FJ": [23.466873939016928, 15.266427802575144],
+    "FK": [1.3650736390414098, 35.62964427943192]
+  },
+  "installation_constants": {
+    "MCP_s_mm": [1.3650736390414098, 35.62964427943192],
+    "MCP_p0_mm": [23.466873939016928, 15.266427802575144],
+    "PIP_s_mm": [-3.4201166695287037, 11.411667137725628],
+    "PIP_p0_mm": [5.4643540679971805, 9.742460209130426]
+  },
+  "marker_order": {
+    "blue_left_to_right": ["B", "A", "D", "J", "I", "K"],
+    "red_left_to_right": ["G", "C", "F"]
+  }
+}
