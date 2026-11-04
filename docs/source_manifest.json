@@ -2,24 +2,6 @@
   "import_date": "2026-11-03",
   "files": [
     {
-      "source": "UROP2100/Mglove/code/finger_main/finger_main.ino",
-      "destination": "code/finger_main/finger_main.ino",
-      "bytes": 26432,
-      "sha256": "0ec9420b92891527110c02f2b55e26072eb0699985286d4d444bf4b9e967d20d"
-    },
-    {
-      "source": "UROP2100/Mglove/code/finger_main/host/finger_host.py",
-      "destination": "code/finger_main/host/finger_host.py",
-      "bytes": 9224,
-      "sha256": "dbfdc7d9c3ef9a519689c9beb14c8f9df3dc952c9aff50026da8f9be4f05407f"
-    },
-    {
-      "source": "UROP2100/Mglove/code/finger_main/host/joint_calibration.py",
-      "destination": "code/finger_main/host/joint_calibration.py",
-      "bytes": 4166,
-      "sha256": "52535d4a5c78cfbb701c513a84e292078a00d4a9cade98cdbca70d1d44585abf"
-    },
-    {
       "source": "UROP2100/Mglove/code/human_rom_test/.gitignore",
       "destination": "code/human_rom_test/.gitignore",
       "bytes": 40,

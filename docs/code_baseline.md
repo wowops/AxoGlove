@@ -1,20 +1,16 @@
 # 既有代码基础
 
-控制、性能测试与标定源码来自既有 `UROP2100/Mglove/code`；原项目未移动或修改。程序源码保持原样，模块说明中的本机路径已调整。来源与文件校验值见 [清单](source_manifest.json)。
+本仓库保留的性能测试与标定源码来自既有 `UROP2100/Mglove/code`。来源与文件校验值见 [清单](source_manifest.json)。
 
-| 文件 | 当前用途 |
-|---|---|
-| `code/finger_main/finger_main.ino` | 食指三自由度控制固件，含 free、position、force 模式 |
-| `code/finger_main/host/finger_host.py` | 串口主机、遥测解析和自动模式 CSV 记录 |
-| `code/finger_main/host/joint_calibration.py` | 读取兼容的关节角查找表并增加遥测字段 |
+## 早期控制原型的位置
 
-## 后续开发前要确认
+`finger_main` 是早期控制原型，已从当前仓库移出。完整文件夹保留在本地 `E:/university/projects/UROP3200/code/finger_main`，包含固件、`finger_host.py` 和 `joint_calibration.py`；移动未修改文件内容。后续本地开发由用户明确要求时再同步到 GitHub。
 
-1. 旧食指固件定义 ID1=MCP 侧摆、ID2=MCP 屈伸、ID3=PIP 屈伸；ROM 和解耦实验固件定义 ID1=PIP、ID2=MCP、ID3=侧摆。当前实物映射需要确认，不能直接混用。
-2. `p` 的角度按舵机位置换算，不是已标定的人手关节目标。
-3. `force` 通过扭矩限制、锚点和低强度门控产生虚拟弹簧行为，参数不代表实测手指作用力。
-4. 主机程序中 CSV 写入位于自动采集路径；交互模式还需接上统一记录。
-5. 当前 `calibration` 工具输出连杆尺寸格式；`joint_calibration.py` 读取的关节角查找表格式不同。该读取器不会自动实现键位映射或关节目标反向控制。
+## 后续开发采用的约定
+
+1. 以测试程序的映射为准：ID1=PIP 屈伸、ID2=MCP 屈伸、ID3=MCP 侧摆。
+2. 舵机编码器位置与人手关节角需要区分，键位动作另行标定和验证。
+3. 当前 `calibration` 工具输出连杆尺寸，不会自动生成关节角查找表或键位动作配置。
 
 ## 已迁入的测试与标定模块
 
