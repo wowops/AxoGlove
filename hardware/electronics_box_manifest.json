@@ -1,0 +1,91 @@
+{
+  "import_date": "2026-12-29",
+  "archive": "UROP2100/Mglove/components4b.zip",
+  "assembly": "hardware/solidworks/electronics_box/box.SLDASM",
+  "files": [
+    {
+      "source": "components4b/electronics_box/box.SLDASM",
+      "destination": "hardware/solidworks/electronics_box/box.SLDASM",
+      "bytes": 201731,
+      "sha256": "f31ab7880806ca2d1e681ddd32a9b2069c85557036dd4e77454748a9cb1e0fd2"
+    },
+    {
+      "source": "components4b/electronics_box/breadboard_400_reference.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/breadboard_400_reference.SLDPRT",
+      "bytes": 56898,
+      "sha256": "06aa31486f44fe844fc2d00e62b1c2e008e34b2ceadd99463d75410f45b76d44"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_base.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_base.SLDPRT",
+      "bytes": 402095,
+      "sha256": "b7ebf53ee1373efeb0c5b63b8a19fceb2c7687a18eb814025673c1eb89e48809"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_base4.1.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_base4.1.SLDPRT",
+      "bytes": 163603,
+      "sha256": "31e5ef018e6e2b3fc79ac9725b9448e840bb6d5a60270949904601f50164e64c"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_base4.2.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_base4.2.SLDPRT",
+      "bytes": 316385,
+      "sha256": "620aa1b987f5c5261e59cc67564eb4d8e2d1ec3ef78e0ea170402a1ccbe48d42"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_base4.3.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_base4.3.SLDPRT",
+      "bytes": 383909,
+      "sha256": "d59623a8b94b28e529db680c5465cd055964817e7bc4d9325830161865591ecc"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_lid.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_lid.SLDPRT",
+      "bytes": 914093,
+      "sha256": "1f776605fc3e839e451edd49041f39f57c71e86dd559de8960242f5e7c15b6ed"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_lid4.1.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_lid4.1.SLDPRT",
+      "bytes": 345993,
+      "sha256": "021102327afd7bcfb9eba1b839a84e84dedccfb606f182afbb8df772857adcd0"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_lid4.2.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_lid4.2.SLDPRT",
+      "bytes": 967947,
+      "sha256": "917073f5d9ff87e002df159a760e416b859e13067aecd6f14c95a8c48c1c0158"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_lid4.3.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_lid4.3.SLDPRT",
+      "bytes": 910398,
+      "sha256": "993175ea7a3561174ab785a4d0c3ce1149a87667922f786787a51698eaabfd4e"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_upper_deck.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_upper_deck.SLDPRT",
+      "bytes": 318075,
+      "sha256": "d578a87cb4b313a0d80a30886e63e49e753394f0fd6724d7863bc01c391201a6"
+    },
+    {
+      "source": "components4b/electronics_box/forearm_box_upper_deck4.1.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/forearm_box_upper_deck4.1.SLDPRT",
+      "bytes": 126604,
+      "sha256": "4e726ab62053b8cdfef5f940b571b67e2e1ffe01b0a89fb14ba432247e8fb8a7"
+    },
+    {
+      "source": "components4b/electronics_box/mega2560.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/mega2560.SLDPRT",
+      "bytes": 142896,
+      "sha256": "234808ab625011de26a3a10daab333af310c8caf66c0437fd6126a8e0507daae"
+    },
+    {
+      "source": "components4b/electronics_box/urt2.SLDPRT",
+      "destination": "hardware/solidworks/electronics_box/urt2.SLDPRT",
+      "bytes": 116658,
+      "sha256": "4f540b4a982be96733bce7d1bd6586889da2925b52d725666b339cf57a733da6"
+    }
+  ]
+}
